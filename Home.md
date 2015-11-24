@@ -5,8 +5,8 @@ At the moment it exports a transparent PNG which you can load in Google Earth, o
 It is a command line utility, but might consider making a Windows GUI version.
 
 ## How to use the software ##
-  * [How to download your Google Location History data in JSON format](GetLocationHistoryJSON.md)
-  * [Usage details](WorldTracker.md)
+  * [How to download your Google Location History data in JSON format](Get Location History JSON)
+  * [Usage details](WorldTracker)
 
 ## Download ##
 Apologies for the link, don't have any other hosting at the moment!
