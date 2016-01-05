@@ -32,6 +32,8 @@ The PNG file can be loaded into Google Earth (using the generated KML file), or 
     * Loads coordinates from a preset list. Eventually I want to include all the countries by their internet code. (Try `usa`, `europe`, `asia`, `es`, `in`, `venice`, `scandinaviabaltic`.)
   * `-g <degrees>`
     * Draws a grid `<degrees>` degrees apart.
+  * `-a <alpha>`
+    * The alpha value (0-255) from transparent to completely opaque.
   * `-c <colorcycle>`
     * The number of seconds that the plotting colour will cycle through the spectrum. There are some presets (try `-c week` or `-c month`.)
   * `-f <fromtimestamp>`
@@ -41,7 +43,8 @@ The PNG file can be loaded into Google Earth (using the generated KML file), or 
   * `-z <zoom>`
     * If you leave the coordinates empty, the program will include the entire world. This sets the number of pixels per degree.
   * `-i <input.json>`
-    * Use this if you are not using the default filename of `LocationHistory.json`/
+    * Use this if you are not using the default filename of `LocationHistory.json`
+
 ## Examples ##
   * `mytrips -n 46 -s 21 -e -70 -west -96 -y 1080 -o test.png -k testout.kml`
     * Generates an overlay within the bounds listed (in this case the eastern United States). The file should be 1080 pixels in height. The output files are `test.png` and `testout.kml`.
