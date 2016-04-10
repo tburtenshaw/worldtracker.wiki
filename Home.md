@@ -8,8 +8,10 @@ It is a command line utility, but might consider making a Windows GUI version.
   * [How to download your Google Location History data in JSON format](How to get your location history)
   * [Usage details](Usage)
 
+
+
 ## Download ##
-Go to Releases to download a preliminary version of the software.
+Go to [Releases](https://github.com/tburtenshaw/worldtracker/releases) to download a preliminary version of the software.
 
 ## Examples ##
 http://imgur.com/a/lBI66
