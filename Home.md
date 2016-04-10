@@ -9,8 +9,7 @@ It is a command line utility, but might consider making a Windows GUI version.
   * [Usage details](Usage)
 
 ## Download ##
-Apologies for the link, don't have any other hosting at the moment!
-https://mega.co.nz/#!p0xTnDDS!Lz1mZ74nFBZ7uyusn5II0DvsPj187H5WYN70ti8C83o
+Go to Releases to download a preliminary version of the software.
 
 ## Examples ##
 http://imgur.com/a/lBI66
