@@ -9,9 +9,11 @@ It is a command line utility, but might consider making a Windows GUI version.
   * [Usage details](Usage)
 
 
-
 ## Download ##
 Go to [Releases](https://github.com/tburtenshaw/worldtracker/releases) to download a preliminary version of the software.
 
 ## Examples ##
 http://imgur.com/a/lBI66
+
+## Screenshots ##
+[[dayofweek.png]]
