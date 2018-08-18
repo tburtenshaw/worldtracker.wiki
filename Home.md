@@ -2,7 +2,7 @@ WorldTracker takes the location data from a JSON file exported from Google Takeo
 
 At the moment it exports a transparent PNG which you can load in Google Earth, or overlay onto another map with Photoshop.
 
-It is a command line utility, but might consider making a Windows GUI version.
+It was initially a command line utility, but I made a Windows GUI version to help visualise things a bit better.
 
 ## How to use the software ##
   * [How to download your Google Location History data in JSON format](How to get your location history)
